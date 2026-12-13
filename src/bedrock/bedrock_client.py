@@ -1,5 +1,3 @@
-from email import message
-
 import boto3
 
 from bedrock.config import AWS_REGION, BEDROCK_MODEL_ID

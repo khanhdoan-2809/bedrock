@@ -1,9 +1,15 @@
-from bedrock_client import BedrockClient
+from bedrock.bedrock_client import BedrockClient
 
-bedrock = BedrockClient()
 
-answer = bedrock.generate(
-    "Explain semantic search."
-)
+def main() -> None:
+    bedrock = BedrockClient()
 
-print(answer)
+    answer = bedrock.generate(
+        "Explain semantic search."
+    )
+
+    print(answer)
+
+
+if __name__ == "__main__":
+    main()
