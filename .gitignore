@@ -11,3 +11,9 @@ wheels/
 
 # Secrets (keep .env.example tracked as the template)
 .env
+
+# Terraform (state can contain account details; tfvars holds your email)
+infra/.terraform/
+infra/*.tfstate
+infra/*.tfstate.*
+infra/terraform.tfvars

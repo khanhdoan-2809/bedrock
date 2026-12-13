@@ -1,0 +1,4 @@
+# Copy to terraform.tfvars and fill in (terraform.tfvars is git-ignored)
+alert_email        = "you@example.com"
+iam_user_name      = "" # e.g. "khanh-dev"; leave empty if you sign in as an admin
+monthly_budget_usd = "5"
